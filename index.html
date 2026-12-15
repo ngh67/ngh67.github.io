@@ -671,6 +671,53 @@
                 margin-top: 15px;
             }
 
+            /* References Section */
+            .ref-card {
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+                border-radius: 10px;
+                padding: 18px 22px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 16px;
+                flex-wrap: wrap;
+                transition: border-color 0.2s ease;
+            }
+            .ref-card:hover {
+                border-color: var(--link-color);
+            }
+            .ref-name {
+                font-family: 'Space Grotesk', sans-serif;
+                font-size: 1.05rem;
+                font-weight: 700;
+                color: var(--text-main);
+            }
+            .ref-role {
+                font-size: 0.9rem;
+                color: var(--text-muted);
+                margin-top: 2px;
+            }
+            .ref-links a {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                padding: 6px 14px;
+                border-radius: 20px;
+                border: 1px solid var(--border-color);
+                background-color: var(--bg-color);
+                color: var(--text-main);
+                font-size: 0.85rem;
+                font-weight: 600;
+                text-decoration: none;
+                transition: all 0.2s ease;
+            }
+            .ref-links a:hover {
+                border-color: var(--link-color);
+                color: var(--link-color);
+                text-decoration: none;
+            }
+
 
 
     </style>
@@ -782,6 +829,24 @@
     <div class="cert-grid">
         <img src="img/Eureka2026_Present_Photo.jpg" alt="Euréka 2026 Student Scientific Research Award - Semi-Final Round" loading="lazy">
         <img src="img/ISDS2026_Photo.jpg" alt="ISDS 2026 - The 4th International Conference on Intelligent Systems and Data Science" loading="lazy">
+    </div>
+</section>
+
+<!-- References Section -->
+<section>
+    <div class="section-header-wrap">
+        <h2 class="section-title">🔗 References</h2>
+    </div>
+    <div class="ref-card">
+        <div>
+            <div class="ref-name">Dr. Minh-Thien Duong</div>
+            <div class="ref-role">Ho Chi Minh City University of Technology and Education (HCM-UTE)</div>
+        </div>
+        <div class="ref-links">
+            <a href="https://scholar.google.com/citations?hl=vi&user=6IPdg_0AAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-graduation-cap"></i> Google Scholar
+            </a>
+        </div>
     </div>
 </section>
 
