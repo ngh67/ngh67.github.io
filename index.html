@@ -943,58 +943,29 @@
     <div class="section-header-wrap">
         <h2 class="section-title">🔬 Research Topics</h2>
     </div>
-    <div class="research-topic-label">// Medical Image Analysis (Segmentation &amp; Classification)</div>
 
-    <div class="research-card">
-        <img src="img/HGFNet_Architecture.png"
-             alt="HGF-Net Architecture: Grouped Multi-Branch Fusion & Residual SE-Attention for Skin Lesion Segmentation"
+    <a href="medical-image-analysis.html" class="research-card" style="text-decoration: none; cursor: pointer;">
+        <img src="img/ISIC2018_Qualitative.png"
+             alt="ISIC 2018 Skin Lesion Segmentation Qualitative Results"
              class="research-thumb"
+             style="cursor: pointer;"
              loading="lazy">
         <div class="research-body">
             <div class="research-badges">
                 <span class="research-task-badge">Segmentation</span>
-                <span class="research-venue-text">ISDS 2026 · Springer CCIS 3253</span>
-            </div>
-            <div class="research-title">HGF-Net: Lightweight U-Shaped Network with Hierarchical Grouped Convolution Fusion</div>
-            <p class="research-desc">
-                Combines Grouped Multi-Branch Fusion (square, vertical, and horizontal grouped convolutions with a 9×9 → 3×3 kernel schedule) and Residual SE-Attention for accurate skin lesion boundary segmentation at low complexity.
-            </p>
-            <div class="research-metrics">
-                <span class="metric-pill">1.59M Params</span>
-                <span class="metric-pill">2.02G FLOPs</span>
-                <span class="metric-pill">ISIC 2018: 88.70% Dice / 81.52% IoU</span>
-                <span class="metric-pill">PH2 (Cross-Dataset): 91.24% Dice</span>
-            </div>
-            <div class="research-actions">
-                <a href="https://doi.org/10.1007/978-981-92-7408-6_19" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-alt"></i> Paper (DOI)
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <div class="research-card">
-        <img src="img/CNN_Mamba_Architecture.png"
-             alt="Hybrid CNN–Mamba Architecture for Breast Ultrasound Image Classification (BUSI)"
-             class="research-thumb"
-             loading="lazy">
-        <div class="research-body">
-            <div class="research-badges">
                 <span class="research-task-badge">Classification</span>
-                <span class="research-venue-text">Euréka 2026 · Semi-Final Round</span>
             </div>
-            <div class="research-title">Hybrid CNN–Mamba Network for Breast Ultrasound Image Classification</div>
+            <div class="research-title">Medical Image Analysis</div>
             <p class="research-desc">
-                Dual-branch architecture fusing a directional Conv Module (3×3, 3×1, 1×3) for local lesion textures with a VSS / SS2D Mamba branch for global contextual modeling on breast ultrasound images.
+                Lightweight deep learning architectures for clinical imaging, covering skin lesion segmentation (<strong>HGF-Net</strong>, ISDS 2026) and breast ultrasound classification (<strong>Hybrid CNN–Mamba</strong>, Euréka 2026).
             </p>
-            <div class="research-metrics">
-                <span class="metric-pill">0.82M Params</span>
-                <span class="metric-pill">0.12G FLOPs</span>
-                <span class="metric-pill">BUSI: 89.49% Accuracy</span>
-                <span class="metric-pill">87.98% F1-Score</span>
+            <div class="research-actions">
+                <span style="display: inline-flex; align-items: center; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; font-weight: 600; color: var(--link-color);">
+                    View Models &amp; Results <i class="fas fa-arrow-right"></i>
+                </span>
             </div>
         </div>
-    </div>
+    </a>
 </section>
 <!-- Certificates Section -->
 <section>
@@ -1067,7 +1038,7 @@
             const lightboxCaption = document.getElementById('lightboxCaption');
             const lightboxClose = document.getElementById('lightboxClose');
 
-            document.querySelectorAll('.cert-grid img, .research-thumb').forEach(function (img) {
+            document.querySelectorAll('.cert-grid img').forEach(function (img) {
                 img.addEventListener('click', function () {
                     lightboxImg.src = img.src;
                     lightboxImg.alt = img.alt;
